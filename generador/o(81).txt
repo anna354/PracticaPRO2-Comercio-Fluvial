@@ -1,0 +1,2 @@
+#mp c2 1
+error: la ciudad no tiene el producto

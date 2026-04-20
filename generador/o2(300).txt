@@ -1,0 +1,101 @@
+#lr
+#eb
+3 10 1 10
+#qp c10 10
+error: no existe el producto
+#mb
+error: no existe el producto
+#ls
+#re
+#ls
+#lr
+#lr
+#hv
+0
+#co c2 c3
+error: no existe la ciudad
+#ep 1
+1 1 3
+#li c5
+error: no existe la ciudad
+#cp c4 11
+error: no existe el producto
+#re
+#cp c5 8
+error: no existe el producto
+#hv
+0
+#pp c5 6
+error: no existe la ciudad
+#ap 4
+#re
+#pp c1 1
+error: no existe la ciudad
+#ep 6
+6 2 1
+#qp c5 7
+error: no existe la ciudad
+#ec c2
+error: no existe la ciudad
+#cp c4 1
+error: no existe la ciudad
+#ap 5
+#ep 7
+7 3 4
+#eb
+3 10 1 10
+#hv
+0
+#ap 1
+#co c2 c5
+error: no existe la ciudad
+#ep 2
+2 3 3
+#ep 1
+1 1 3
+#ep 2
+2 3 3
+#ls
+#ap 2
+#ep 1
+1 1 3
+#mb
+#pp c4 5
+error: no existe la ciudad
+#mb
+#cn
+18
+#co c5 c1
+error: no existe la ciudad
+#co c4 c4
+error: ciudad repetida
+#ec c1
+error: no existe la ciudad
+#li c12
+error: no existe la ciudad
+#cn
+18
+#pp c4 4
+error: no existe la ciudad
+#ec c2
+error: no existe la ciudad
+#pp c5 5
+error: no existe la ciudad
+#hv
+0
+#mb
+#cn
+18
+#co c4 c5
+error: no existe la ciudad
+#pp c5 6
+error: no existe la ciudad
+#ls
+#cn
+18
+#hv
+0
+#ec c1
+error: no existe la ciudad
+#qp c4 6
+error: no existe la ciudad

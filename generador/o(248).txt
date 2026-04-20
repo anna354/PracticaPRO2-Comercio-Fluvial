@@ -1,0 +1,11 @@
+#cp c5 5
+error: no existe el producto
+#ls
+#mb
+error: no existe el producto
+#eb
+4 19 1 20
+#cn
+4
+#cn
+4

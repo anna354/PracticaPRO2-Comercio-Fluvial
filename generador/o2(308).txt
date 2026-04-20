@@ -1,0 +1,25 @@
+#lr
+#ap 5
+#mb
+#qp c3 4
+error: no existe la ciudad
+#ap 1
+#li c22
+error: no existe la ciudad
+#lr
+#cn
+10
+#cn
+10
+#co c37 c11
+error: no existe la ciudad
+#ep 4
+4 1 4
+#lr
+#cn
+10
+#hv
+0
+#eb
+3 15 6 19
+#lr

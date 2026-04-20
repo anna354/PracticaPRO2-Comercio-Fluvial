@@ -1,0 +1,14 @@
+#ep 8
+error: no existe el producto
+#hv
+0
+#hv
+0
+#co c2 c2
+error: ciudad repetida
+#co c2 c5
+error: no existe la ciudad
+#cp c2 10
+error: no existe el producto
+#qp c1 10
+error: no existe el producto

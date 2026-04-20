@@ -1,0 +1,6 @@
+#cn
+5
+#mb
+error: no se puede comprar y vender el mismo producto
+#mb
+error: no existe el producto

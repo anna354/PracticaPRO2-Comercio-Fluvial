@@ -1,0 +1,32 @@
+#li c18
+error: no existe la ciudad
+#ap 4
+#ep 7
+7 2 1
+#li c18
+error: no existe la ciudad
+#li c12
+error: no existe la ciudad
+#cn
+10
+#co c1 c1
+error: ciudad repetida
+#qp c4 2
+error: no existe la ciudad
+#lr
+#li c4
+error: no existe la ciudad
+#co c7 c5
+error: no existe la ciudad
+#cn
+10
+#cp c5 8
+error: no existe la ciudad
+#re
+#hv
+0
+#ap 4
+#re
+#eb
+2 2 6 7
+#re

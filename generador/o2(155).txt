@@ -1,0 +1,4 @@
+#ec c3
+error: no existe la ciudad
+#qp c3 3
+error: no existe la ciudad

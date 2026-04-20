@@ -1,0 +1,4 @@
+#mb
+#re
+#mp c1 4
+error: no existe la ciudad

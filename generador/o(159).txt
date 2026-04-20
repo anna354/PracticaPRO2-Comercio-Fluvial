@@ -1,0 +1,10 @@
+#cp c5 8
+error: no existe el producto
+#li c16
+error: no existe la ciudad
+#mp c3 4
+error: no existe el producto
+#co c1 c1
+error: ciudad repetida
+#ls
+#ap 4

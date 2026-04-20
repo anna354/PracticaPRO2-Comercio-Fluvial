@@ -1,0 +1,18 @@
+#ec c8
+error: no existe la ciudad
+#li c8
+error: no existe la ciudad
+#re
+#mb
+#co c4 c2
+#ep 6
+error: no existe el producto
+#ls
+#ep 2
+2 2 5
+#ls
+#lr
+#qp c5 2
+error: no existe la ciudad
+#mb
+error: no existe el producto

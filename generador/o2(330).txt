@@ -1,0 +1,4 @@
+#ls
+#ls
+#li c27
+error: no existe la ciudad

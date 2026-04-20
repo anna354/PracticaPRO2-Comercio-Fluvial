@@ -1,0 +1,7 @@
+#ap 2
+#li c11
+error: no existe la ciudad
+#ec c1
+0 0
+#pp c7 5
+error: no existe el producto

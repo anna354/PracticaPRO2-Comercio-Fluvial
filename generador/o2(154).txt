@@ -1,0 +1,6 @@
+#li c12
+error: no existe la ciudad
+#re
+#ls
+#hv
+18

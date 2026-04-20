@@ -1,0 +1,11 @@
+#ls
+#mb
+error: no existe el producto
+#mb
+error: no se puede comprar y vender el mismo producto
+#lr
+#ep 9
+error: no existe el producto
+#qp c1 2
+error: la ciudad no tiene el producto
+#ls

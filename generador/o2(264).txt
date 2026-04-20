@@ -1,0 +1,14 @@
+#ec c3
+0 0
+#re
+#cp c13 3
+error: no existe la ciudad
+#eb
+5 5 4 6
+#cp c9 1
+error: no existe la ciudad
+#co c4 c4
+error: ciudad repetida
+#eb
+5 5 4 6
+#ap 3

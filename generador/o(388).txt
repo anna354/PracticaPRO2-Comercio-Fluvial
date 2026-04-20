@@ -1,0 +1,4 @@
+#re
+#cp c2 4
+error: la ciudad no tiene el producto
+#ap 3

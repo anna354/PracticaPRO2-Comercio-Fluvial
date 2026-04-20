@@ -1,0 +1,12 @@
+#ep 6
+error: no existe el producto
+#hv
+0
+#re
+#ap 1
+#mp c4 4
+error: la ciudad no tiene el producto
+#li c21
+error: no existe la ciudad
+#ep 6
+error: no existe el producto

@@ -1,0 +1,10 @@
+#co c2 c1
+error: no existe la ciudad
+#ap 5
+#mp c2 4
+error: no existe la ciudad
+#ep 4
+4 4 4
+#qp c4 1
+error: no existe la ciudad
+#lr

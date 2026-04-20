@@ -1,0 +1,11 @@
+#eb
+3 10 2 19
+#mb
+error: no existe el producto
+#mp c5 2
+error: no existe la ciudad
+#ap 5
+#cn
+8
+#cp c5 1
+error: no existe la ciudad

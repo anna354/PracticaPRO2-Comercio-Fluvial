@@ -1,0 +1,6 @@
+#li c20
+error: no existe la ciudad
+#li c2
+error: no existe la ciudad
+#eb
+3 20 2 7

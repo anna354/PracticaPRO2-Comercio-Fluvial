@@ -1,0 +1,10 @@
+#cn
+5
+#cn
+5
+#cn
+5
+#co c4 c3
+error: no existe la ciudad
+#mp c4 3
+error: no existe la ciudad

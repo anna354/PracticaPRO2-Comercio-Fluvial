@@ -1,0 +1,5 @@
+#co c11 c7
+#ap 5
+#mb
+#mp c1 3
+error: la ciudad no tiene el producto

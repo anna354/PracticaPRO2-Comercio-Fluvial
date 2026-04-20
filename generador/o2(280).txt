@@ -1,0 +1,9 @@
+#cn
+5
+#re
+#ep 5
+5 4 2
+#mp c3 5
+error: no existe la ciudad
+#mb
+error: no existe el producto

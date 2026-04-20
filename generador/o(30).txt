@@ -1,0 +1,8 @@
+#re
+#ap 5
+#lr
+#cp c4 7
+error: no existe la ciudad
+#co c3 c1
+error: no existe la ciudad
+#re

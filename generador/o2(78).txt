@@ -1,0 +1,6 @@
+#co c2 c2
+error: ciudad repetida
+#ec c5
+error: no existe la ciudad
+#cn
+2

@@ -1,0 +1,6 @@
+#co c1 c5
+error: no existe la ciudad
+#eb
+5 14 6 4
+#lr
+#lr

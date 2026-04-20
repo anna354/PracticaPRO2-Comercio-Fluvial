@@ -1,0 +1,10 @@
+#qp c1 1
+error: la ciudad no tiene el producto
+#ap 4
+#cn
+10
+#cn
+10
+#cp c7 4
+error: no existe la ciudad
+#ap 2

@@ -1,0 +1,9 @@
+#eb
+1 6 3 15
+#hv
+0
+#mp c3 6
+error: no existe el producto
+#mb
+error: no existe el producto
+#re

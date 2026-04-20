@@ -1,0 +1,9 @@
+#cn
+5
+#li c21
+error: no existe la ciudad
+#cn
+5
+#ep 2
+2 5 2
+#ls

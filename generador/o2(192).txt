@@ -1,0 +1,31 @@
+#lr
+#cp c2 6
+error: no existe la ciudad
+#mb
+error: no existe el producto
+#eb
+4 14 6 6
+#ep 1
+1 3 3
+#re
+#qp c2 11
+error: no existe el producto
+#mb
+error: no existe el producto
+#eb
+4 14 6 6
+#mp c4 7
+error: no existe el producto
+#hv
+0
+#ap 1
+#ls
+#cp c2 1
+error: no existe la ciudad
+#ap 3
+#ep 3
+3 5 1
+#ls
+#ap 2
+#mb
+#ap 1

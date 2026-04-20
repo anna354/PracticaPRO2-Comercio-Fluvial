@@ -1,0 +1,19 @@
+#mb
+error: no se puede comprar y vender el mismo producto
+#ep 1
+1 3 3
+#ap 4
+#mb
+#ap 2
+#ap 4
+#eb
+2 2 3 18
+#lr
+#co c5 c5
+error: ciudad repetida
+#ap 2
+#pp c5 5
+error: no existe la ciudad
+#mb
+#co c4 c5
+error: no existe la ciudad

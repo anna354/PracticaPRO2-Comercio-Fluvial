@@ -1,0 +1,7 @@
+#ep 2
+2 5 4
+#lr
+#ec c4
+0 0
+#cp c2 10
+error: no existe el producto

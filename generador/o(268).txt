@@ -1,0 +1,19 @@
+#ls
+#li c1
+error: no existe la ciudad
+#ep 4
+4 2 5
+#cp c1 11
+error: no existe el producto
+#pp c2 5
+error: no existe la ciudad
+#ap 3
+#cp c3 4
+error: no existe la ciudad
+#ec c3
+error: no existe la ciudad
+#li c19
+error: no existe la ciudad
+#mb
+#qp c4 5
+error: no existe la ciudad

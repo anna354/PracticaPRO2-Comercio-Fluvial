@@ -1,0 +1,16 @@
+#re
+#mb
+error: no existe el producto
+#cn
+2
+#hv
+0
+#qp c6 1
+error: no existe la ciudad
+#re
+#qp c3 4
+error: no existe el producto
+#lr
+#re
+#hv
+0

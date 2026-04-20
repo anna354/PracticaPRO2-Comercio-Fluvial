@@ -1,0 +1,10 @@
+#re
+#mp c7 4
+error: no existe la ciudad
+#cn
+6
+#re
+#ls
+#lr
+#ls
+#mb

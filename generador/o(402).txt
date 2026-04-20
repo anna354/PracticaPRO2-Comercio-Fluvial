@@ -1,0 +1,43 @@
+#ap 2
+#co c5 c11
+error: no existe la ciudad
+#ec c2
+0 0
+#lr
+#cp c3 4
+error: no existe la ciudad
+#ap 2
+#li c20
+error: no existe la ciudad
+#qp c5 5
+error: no existe la ciudad
+#cn
+10
+#ec c3
+error: no existe la ciudad
+#mb
+#li c5
+error: no existe la ciudad
+#ls
+#co c3 c3
+error: ciudad repetida
+#li c20
+error: no existe la ciudad
+#eb
+7 1 2 7
+#cp c2 2
+error: no existe la ciudad
+#ec c1
+error: no existe la ciudad
+#lr
+#hv
+0
+#ec c6
+error: no existe la ciudad
+#mb
+#cn
+10
+#pp c5 2
+error: no existe la ciudad
+#li c1
+#ap 4

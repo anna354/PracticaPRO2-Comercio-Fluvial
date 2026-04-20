@@ -1,0 +1,26 @@
+#cn
+6
+#ls
+#re
+#cn
+6
+#cn
+6
+#pp c3 10
+error: no existe el producto
+#ep 5
+5 5 5
+#hv
+0
+#mb
+error: no se puede comprar y vender el mismo producto
+#eb
+4 2 3 2
+#ep 10
+error: no existe el producto
+#hv
+0
+#mp c2 5
+error: no existe la ciudad
+#ec c2
+error: no existe la ciudad

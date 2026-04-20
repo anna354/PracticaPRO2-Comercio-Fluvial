@@ -1,0 +1,7 @@
+#re
+#mb
+error: no existe el producto
+#li c11
+error: no existe la ciudad
+#eb
+3 13 4 7

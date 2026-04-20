@@ -1,0 +1,31 @@
+#qp c6 8
+error: no existe el producto
+#lr
+#ep 4
+error: no existe el producto
+#mb
+error: no existe el producto
+#cn
+3
+#re
+#li c18
+error: no existe la ciudad
+#eb
+3 17 2 3
+#re
+#co c5 c2
+error: no existe la ciudad
+#ls
+#mb
+error: no existe el producto
+#ap 2
+#cn
+5
+#mp c4 5
+error: no existe la ciudad
+#pp c2 3
+error: no existe la ciudad
+#mb
+error: no se puede comprar y vender el mismo producto
+#eb
+3 17 2 3

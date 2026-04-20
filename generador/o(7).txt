@@ -1,0 +1,8 @@
+#co c1 c11
+error: no existe la ciudad
+#li c16
+error: no existe la ciudad
+#ec c11
+error: no existe la ciudad
+#hv
+0

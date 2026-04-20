@@ -1,0 +1,12 @@
+#ep 4
+error: no existe el producto
+#cn
+3
+#mb
+error: no existe el producto
+#re
+#cn
+3
+#re
+#mb
+error: no se puede comprar y vender el mismo producto

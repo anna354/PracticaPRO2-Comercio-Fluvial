@@ -1,0 +1,6 @@
+#cn
+3
+#lr
+#cp c3 7
+error: no existe el producto
+#re

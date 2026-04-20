@@ -1,0 +1,2 @@
+#cp c1 1
+error: no existe la ciudad

@@ -1,0 +1,7 @@
+#qp c3 1
+error: no existe la ciudad
+#mp c4 9
+error: no existe el producto
+#ap 4
+#eb
+1 4 2 8

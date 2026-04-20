@@ -1,0 +1,10 @@
+#ec c3
+error: no existe la ciudad
+#ec c4
+error: no existe la ciudad
+#hv
+0
+#pp c3 5
+error: no existe el producto
+#mb
+error: no existe el producto

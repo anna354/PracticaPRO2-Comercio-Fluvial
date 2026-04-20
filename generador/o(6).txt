@@ -1,0 +1,14 @@
+#eb
+2 11 3 16
+#cn
+4
+#lr
+#re
+#cn
+4
+#cp c5 9
+error: no existe el producto
+#ec c3
+0 0
+#ls
+#ls

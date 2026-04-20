@@ -1,0 +1,20 @@
+#hv
+0
+#eb
+1 19 2 20
+#ls
+#mp c1 5
+error: no existe el producto
+#cn
+2
+#co c11 c3
+error: no existe la ciudad
+#li c9
+error: no existe la ciudad
+#lr
+#ls
+#ap 4
+#ap 4
+#re
+#eb
+1 19 2 20

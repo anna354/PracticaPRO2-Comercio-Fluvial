@@ -1,0 +1,15 @@
+#lr
+#hv
+0
+#ls
+#ls
+#co c3 c2
+error: no existe la ciudad
+#ap 3
+#pp c2 5
+error: no existe la ciudad
+#ls
+#ec c4
+error: no existe la ciudad
+#re
+#lr

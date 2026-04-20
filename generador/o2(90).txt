@@ -1,0 +1,51 @@
+#cp c1 2
+error: no existe la ciudad
+#ec c2
+error: no existe la ciudad
+#pp c4 8
+error: no existe el producto
+#ec c1
+error: no existe la ciudad
+#mp c2 8
+error: no existe el producto
+#cp c3 4
+error: no existe el producto
+#co c5 c3
+error: no existe la ciudad
+#lr
+#ap 5
+#qp c5 8
+error: no existe la ciudad
+#ec c3
+error: no existe la ciudad
+#cp c1 3
+error: no existe la ciudad
+#co c2 c1
+error: no existe la ciudad
+#ap 5
+#co c4 c3
+error: no existe la ciudad
+#ep 3
+3 1 2
+#mb
+#eb
+6 6 3 1
+#mp c1 8
+error: no existe la ciudad
+#hv
+0
+#re
+#re
+#pp c5 3
+error: no existe la ciudad
+#eb
+6 6 3 1
+#ap 4
+#cp c2 5
+error: no existe la ciudad
+#hv
+0
+#qp c3 7
+error: no existe la ciudad
+#ep 7
+7 1 2

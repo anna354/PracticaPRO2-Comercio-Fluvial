@@ -1,0 +1,10 @@
+#ec c11
+error: no existe la ciudad
+#ap 4
+#mp c4 7
+error: la ciudad no tiene el producto
+#eb
+3 5 2 19
+#mp c7 7
+error: no existe la ciudad
+#re

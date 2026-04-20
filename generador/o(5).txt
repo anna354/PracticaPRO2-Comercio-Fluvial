@@ -1,0 +1,68 @@
+#re
+#ls
+#ep 8
+error: no existe el producto
+#cn
+5
+#ep 1
+1 2 5
+#ap 3
+#co c5 c1
+error: no existe la ciudad
+#mp c3 2
+error: la ciudad no tiene el producto
+#ap 5
+#lr
+#ls
+#ec c3
+error: no existe la ciudad
+#ls
+#ap 3
+#ls
+#ap 5
+#cp c5 2
+error: no existe la ciudad
+#pp c3 7
+error: no existe la ciudad
+#eb
+4 17 2 10
+#ap 2
+#li c17
+error: no existe la ciudad
+#pp c1 6
+error: no existe la ciudad
+#pp c2 6
+error: no existe la ciudad
+#ec c5
+error: no existe la ciudad
+#qp c5 7
+error: no existe la ciudad
+#mb
+error: no se puede comprar y vender el mismo producto
+#re
+#co c5 c1
+error: no existe la ciudad
+#li c9
+error: no existe la ciudad
+#eb
+4 17 2 10
+#re
+#li c5
+error: no existe la ciudad
+#cp c4 3
+error: no existe la ciudad
+#co c5 c1
+error: no existe la ciudad
+#cn
+23
+#lr
+#li c9
+error: no existe la ciudad
+#lr
+#mb
+#co c5 c1
+error: no existe la ciudad
+#ep 2
+2 4 1
+#cp c4 7
+error: no existe la ciudad

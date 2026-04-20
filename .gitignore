@@ -1,0 +1,12 @@
+# Objetos y ejecutables compilation C++
+*.o
+*.exe
+*.tar
+# Documentación generada (Doxygen)
+DOC/
+html/
+latex/
+*.zip
+# Archivos de sistema y temporales
+.DS_Store
+Thumbs.db

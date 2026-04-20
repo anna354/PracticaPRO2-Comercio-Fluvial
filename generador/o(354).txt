@@ -1,0 +1,22 @@
+#hv
+0
+#co c4 c1
+error: no existe la ciudad
+#ls
+#pp c4 4
+error: no existe el producto
+#hv
+0
+#ap 4
+#cp c4 1
+error: no existe la ciudad
+#hv
+0
+#cp c1 2
+error: no existe la ciudad
+#cn
+7
+#cn
+7
+#eb
+1 16 3 12

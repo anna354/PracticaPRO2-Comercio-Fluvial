@@ -1,0 +1,15 @@
+#ls
+#mb
+#co c2 c5
+error: no existe la ciudad
+#co c1 c1
+error: ciudad repetida
+#co c3 c3
+error: ciudad repetida
+#ep 1
+1 4 4
+#lr
+#co c1 c1
+error: ciudad repetida
+#ec c5
+error: no existe la ciudad

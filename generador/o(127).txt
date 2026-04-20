@@ -1,0 +1,4 @@
+#ec c5
+error: no existe la ciudad
+#pp c3 11
+error: no existe el producto

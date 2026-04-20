@@ -1,0 +1,6 @@
+#ls
+#ls
+#ap 2
+#mb
+error: no existe el producto
+#mb

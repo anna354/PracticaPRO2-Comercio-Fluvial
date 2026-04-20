@@ -1,0 +1,26 @@
+#ap 3
+#cp c3 7
+error: no existe el producto
+#mp c4 7
+error: no existe el producto
+#li c8
+error: no existe la ciudad
+#co c4 c4
+error: ciudad repetida
+#ep 1
+1 3 2
+#cn
+6
+#lr
+#ap 1
+#pp c2 5
+error: no existe la ciudad
+#re
+#li c19
+error: no existe la ciudad
+#cn
+7
+#re
+#cn
+7
+#ap 4

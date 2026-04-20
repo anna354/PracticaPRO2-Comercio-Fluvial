@@ -1,0 +1,22 @@
+#ap 5
+#pp c1 1
+error: no existe la ciudad
+#ep 5
+5 5 2
+#hv
+0
+#ep 6
+6 3 3
+#ls
+#mp c2 1
+error: no existe la ciudad
+#ec c2
+error: no existe la ciudad
+#co c1 c1
+error: ciudad repetida
+#li c18
+error: no existe la ciudad
+#pp c1 1
+error: no existe la ciudad
+#ep 8
+8 1 4

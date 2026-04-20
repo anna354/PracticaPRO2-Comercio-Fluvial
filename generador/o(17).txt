@@ -1,0 +1,6 @@
+#ec c7
+error: no existe la ciudad
+#hv
+0
+#ec c6
+error: no existe la ciudad

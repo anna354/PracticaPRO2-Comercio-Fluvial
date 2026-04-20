@@ -1,0 +1,7 @@
+#cn
+5
+#mp c1 10
+error: no existe el producto
+#ep 7
+error: no existe el producto
+#ls

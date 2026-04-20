@@ -1,0 +1,2 @@
+#co c5 c5
+error: ciudad repetida

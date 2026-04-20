@@ -1,0 +1,8 @@
+#ep 4
+error: no existe el producto
+#ec c4
+error: no existe la ciudad
+#qp c4 4
+error: no existe el producto
+#ep 6
+error: no existe el producto

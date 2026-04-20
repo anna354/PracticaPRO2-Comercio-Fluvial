@@ -1,0 +1,7 @@
+#ap 4
+#ls
+#ls
+#cp c3 5
+error: no existe la ciudad
+#eb
+1 2 2 1

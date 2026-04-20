@@ -1,0 +1,6 @@
+#co c1 c1
+error: ciudad repetida
+#hv
+0
+#cn
+2

@@ -1,0 +1,15 @@
+#cp c2 4
+error: no existe el producto
+#ep 5
+error: no existe el producto
+#co c4 c5
+error: no existe la ciudad
+#cp c3 5
+error: no existe el producto
+#qp c2 1
+error: no existe la ciudad
+#eb
+2 7 1 5
+#hv
+0
+#ls

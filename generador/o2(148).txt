@@ -1,0 +1,7 @@
+#cp c4 2
+error: no existe la ciudad
+#re
+#mb
+error: no existe el producto
+#co c3 c4
+error: no existe la ciudad

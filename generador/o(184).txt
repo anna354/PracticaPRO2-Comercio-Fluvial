@@ -1,0 +1,16 @@
+#ep 6
+error: no existe el producto
+#mp c2 7
+error: no existe el producto
+#mp c1 6
+error: no existe el producto
+#cn
+3
+#re
+#cn
+3
+#cp c7 8
+error: no existe el producto
+#re
+#cn
+3

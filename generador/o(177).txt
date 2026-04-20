@@ -1,0 +1,14 @@
+#li c14
+error: no existe la ciudad
+#ap 2
+#hv
+0
+#hv
+0
+#li c20
+error: no existe la ciudad
+#pp c4 1
+24 8
+#qp c6 3
+error: no existe la ciudad
+#ap 2

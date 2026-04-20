@@ -1,0 +1,14 @@
+#ap 4
+#pp c6 5
+error: no existe la ciudad
+#ep 1
+1 1 2
+#co c6 c7
+error: no existe la ciudad
+#mb
+error: no se puede comprar y vender el mismo producto
+#cp c3 3
+error: no existe la ciudad
+#co c5 c4
+error: no existe la ciudad
+#lr

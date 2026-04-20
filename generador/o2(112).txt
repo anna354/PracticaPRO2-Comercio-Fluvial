@@ -1,0 +1,6 @@
+#qp c4 11
+error: no existe el producto
+#eb
+1 1 5 9
+#mp c5 7
+error: no existe el producto

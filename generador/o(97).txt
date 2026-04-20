@@ -1,0 +1,26 @@
+#lr
+#ap 5
+#ep 5
+5 1 3
+#li c10
+error: no existe la ciudad
+#mp c4 8
+error: no existe la ciudad
+#co c3 c4
+error: no existe la ciudad
+#mb
+error: no se puede comprar y vender el mismo producto
+#cp c3 8
+error: no existe la ciudad
+#eb
+2 1 1 7
+#qp c5 5
+error: no existe la ciudad
+#cn
+9
+#li c8
+error: no existe la ciudad
+#pp c2 8
+error: no existe la ciudad
+#qp c2 1
+error: no existe la ciudad

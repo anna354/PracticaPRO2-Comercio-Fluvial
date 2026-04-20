@@ -1,0 +1,4 @@
+#co c1 c4
+error: no existe la ciudad
+#ep 3
+error: no existe el producto

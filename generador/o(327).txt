@@ -1,0 +1,48 @@
+#eb
+2 10 3 6
+#hv
+0
+#cp c13 4
+error: la ciudad no tiene el producto
+#li c14
+#ep 9
+error: no existe el producto
+#cp c17 9
+error: no existe el producto
+#cp c44 4
+error: la ciudad no tiene el producto
+#eb
+2 10 3 6
+#re
+#ep 1
+1 2 4
+#re
+#eb
+2 10 3 6
+#co c3 c48
+error: no existe la ciudad
+#ep 7
+error: no existe el producto
+#pp c14 3
+error: la ciudad ya tiene el producto
+#eb
+2 10 3 6
+#ls
+#ap 1
+#eb
+2 10 3 6
+#cp c21 3
+error: la ciudad no tiene el producto
+#co c14 c22
+#ap 2
+#ep 3
+3 3 3
+#mb
+#ap 2
+#qp c20 5
+error: la ciudad no tiene el producto
+#lr
+#hv
+0
+#cn
+9

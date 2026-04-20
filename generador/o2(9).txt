@@ -1,0 +1,4 @@
+#ec c4
+error: no existe la ciudad
+#pp c2 4
+100 20

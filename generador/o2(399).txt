@@ -1,0 +1,27 @@
+#eb
+1 18 2 1
+#re
+#lr
+#ep 3
+3 4 5
+#li c16
+error: no existe la ciudad
+#lr
+#co c2 c2
+error: ciudad repetida
+#eb
+1 18 2 1
+#cn
+6
+#cn
+6
+#eb
+1 18 2 1
+#ec c2
+error: no existe la ciudad
+#mb
+#co c1 c3
+error: no existe la ciudad
+#co c5 c5
+error: ciudad repetida
+#re

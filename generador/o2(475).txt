@@ -1,0 +1,26 @@
+#li c15
+error: no existe la ciudad
+#co c1 c9
+error: no existe la ciudad
+#ap 4
+#mb
+error: no existe el producto
+#re
+#ec c11
+error: no existe la ciudad
+#co c5 c5
+error: ciudad repetida
+#mb
+#eb
+1 15 6 20
+#co c3 c1
+#ap 4
+#pp c9 9
+error: no existe la ciudad
+#mp c1 6
+error: la ciudad no tiene el producto
+#lr
+#ls
+#mb
+#cn
+10

@@ -1,0 +1,6 @@
+#pp c3 4
+error: no existe el producto
+#eb
+1 11 3 17
+#mb
+error: no se puede comprar y vender el mismo producto
